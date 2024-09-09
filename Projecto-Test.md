@@ -3,7 +3,7 @@ Bienvenido con Proyecto first
 * [Riesgos](https://github.com/v-fearam/first/wiki/Riesgos)
 
 ### DONE 
-*  cumple os criterios de aceptacion 
+*  cumple los criterios de aceptacion 
 *  paso el review de un compañero 
 *  esta mergeado dentro dev
   
